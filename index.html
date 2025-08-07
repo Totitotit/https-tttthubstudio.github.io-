@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Профессиональный компьютерный мастер в Краснокаменске. Ремонт компьютеров, ноутбуков, установка программ и диагностика." />
+  <meta name="keywords" content="компьютерный мастер, Краснокаменск, ремонт компьютеров, обслуживание ПК" />
+  <title>Компьютерный мастер</title>
+  <!-- Подключение Font Awesome для иконок -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <style>
+    /* Градиентный фон для всей страницы */
+    body {
+      font-family: 'Arial Black', Gadget, sans-serif;
+      margin: 0;
+      padding: 0;
+      /* Градиент с плавным переходом цветов */
+      background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+      color: #333;
+      line-height: 1.5;
+    }
+
+    /* Тень и градиент для заголовка */
+    header {
+      background: linear-gradient(90deg, #2c3e50, #34495e);
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+      position: relative;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 36px;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: pulse 3s infinite;
+    }
+
+    header h1 i {
+      margin-right: 10px;
+      font-size: 36px;
+      animation: pulse 3s infinite;
+    }
+
+    /* Навигация с эффектами при наведении */
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: #ecf0f1;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      font-size: 20px;
+      transition: all 0.3s ease;
+    }
+    nav a:hover {
+      text-decoration: underline;
+      color: #f39c12;
+      transform: scale(1.1);
+    }
+
+    /* Общий стиль секций с эффектом появления */
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+      background: rgba(255,255,255,0.8);
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      margin-top: 30px;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeInUp 1s forwards;
+    }
+    @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    h2 {
+      font-size: 28px;
+      margin-bottom: 20px;
+      position: relative;
+    }
+
+    /* Заголовок "Добро пожаловать!" с анимацией */
+    #welcome h2 {
+      font-size: 32px;
+      color: #e67e22;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+      animation: bounce 2s infinite;
+    }
+    @keyframes bounce {
+      0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+      40% {transform: translateY(-10px);}
+      60% {transform: translateY(-5px);}
+    }
+
+    /* Стиль карточек услуг с эффектами */
+    .service-card {
+      background-color: #fff;
+      padding: 20px;
+      flex: 1 1 calc(25% - 20px);
+      margin: 10px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .service-card:hover {
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      transform: translateY(-5px);
+    }
+    /* Иконки перед заголовками услуг */
+    .service-card h3 {
+      font-size: 24px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+    }
+    .service-card h3 i {
+      margin-right: 10px;
+      font-size: 28px;
+      transition: transform 0.3s;
+    }
+    /* Цветовые стили для заголовков */
+    .service-card:nth-child(1) h3 { color: #e74c3c; }
+    .service-card:nth-child(2) h3 { color: #2980b9; }
+    .service-card:nth-child(3) h3 { color: #27ae60; }
+    .service-card:nth-child(4) h3 { color: #f39c12; }
+    .service-card:nth-child(5) h3 { color: #8e44ad; }
+    .service-card:nth-child(6) h3 { color: #16a085; }
+    .service-card:nth-child(7) h3 { color: #c0392b; }
+    .service-card:nth-child(8) h3 { color: #d35400; }
+
+    /* Карточки с эффектом при наведении */
+    /* добавил немного масштабирования и тени */
+    
+    /* Подвал с градиентом */
+    footer {
+      background: linear-gradient(90deg, #2c3e50, #34495e);
+      color: #ecf0f1;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+      font-size: 18px;
+      box-shadow: inset 0 0 10px rgba(0,0,0,0.3);
+    }
+
+    /* Кнопки с плавным эффектом */
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      background-color: #2980b9;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 20px;
+      font-weight: bold;
+      margin-top: 20px;
+      transition: all 0.3s ease, transform 0.2s;
+    }
+    .btn:hover {
+      background-color: #3498db;
+      transform: scale(1.05);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    /* Эффекты для иконок */
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+
+    /* Раздел Авито с фоном и анимацией */
+    #avito h2 {
+      font-size: 30px;
+      margin-bottom: 20px;
+      color: #2ecc71;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1><i class="fas fa-tools"></i>Компьютерный мастер</h1>
+    <nav>
+      <a href="#services">Услуги</a>
+      <a href="#contacts">Контакты</a>
+      <a href="#avito">Авито</a>
+    </nav>
+  </header>
+
+  <section id="welcome">
+    <h2>Добро пожаловать!</h2>
+    <p>Ремонт и обслуживание компьютеров, ноутбуков. Качественно, по разумным ценам.</p>
+  </section>
+
+  <section id="services">
+    <h2>Мои услуги</h2>
+    <div class="services" style="display:flex; flex-wrap: wrap; justify-content: center;">
+      <div class="service-card">
+        <h3><i class="fas fa-desktop"></i> Старый компьютер?</h3>
+        <p>Улучшение производительности</p>
+      </div>
+      <div class="service-card">
+        <h3><i class="fas fa-sync-alt"></i> Апгрейд</h3>
+      </div>      
+      <div class="service-card">
+        <h3><i class="fas fa-search"></i> Диагностика</h3>
+        <p>Обнаружение неисправностей в компьютерах и ноутбуках.</p>
+      </div>
+      <div class="service-card">
+        <h3><i class="fas fa-wrench"></i> Ремонт</h3>
+        <p>Замена комплектующих, устранение неисправностей, установка программ.</p>
+      </div>
+      <div class="service-card">
+        <h3><i class="fas fa-tools"></i> Обслуживание</h3>
+        <p>Замена термопасты, чистка, сборка.</p>
+      </div>
+      <div class="service-card">
+        <h3><i class="fas fa-cogs"></i> Установка ОС</h3>
+        <p>Установка и настройка операционных систем и программного обеспечения.</p>
+      </div>
+      <div class="service-card">
+        <h3><i class="fas fa-unlock"></i> Сброс пароля</h3>
+      </div>
+      <div class="service-card">
+        <h3><i class="fas fa-ellipsis-h"></i> Прочее</h3>
+      </div>         
+    </div>
+  </section>
+
+  <section id="contacts">
+    <h2>Контакты</h2>
+    <p><i class="fas fa-phone"></i> Телефон: +7 (914) 486-29-37</p>
+    <p><i class="fas fa-map-marker-alt"></i> Адрес: Краснокаменск</p>
+    <a class="btn" href="#top" id="callBtn"><i class="fas fa-envelope"></i> Связаться со мной</a>
+  </section>
+
+  <section id="avito" style="text-align: center; margin-top: 40px;">
+    <h2>Мои объявления на Авито</h2>
+    <a class="btn" href="https://www.avito.ru/user/955ac07d592feec5acf4cd431f57ff70/profile/all/predlozheniya_uslug?sellerId=955ac07d592feec5acf4cd431f57ff70" target="_blank">
+      <i class="fas fa-external-link-alt"></i> Перейти на Авито
+    </a>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Ростислав. Все права защищены.</p>
+  </footer>
+
+  <script>
+    document.getElementById('callBtn').addEventListener('click', function(e) {
+      e.preventDefault();
+      alert('Позвоните по номеру +7 (914) 486-29-37');
+    });
+  </script>
+</body>
+</html>
